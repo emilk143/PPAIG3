@@ -1,0 +1,3946 @@
+{
+  "root": {
+    "parent": "none",
+    "resource": "root.glb",
+    "template": "T_root.glb",
+    "Pixel Pulse Gallery 9": {
+      "resource": "Pixel Pulse Gallery 9.glb",
+      "resource_type": "door"
+    },
+    "Pixel Pulse Gallery 10": {
+      "resource": "Pixel Pulse Gallery 10.glb",
+      "resource_type": "door"
+    },
+    "Pixel Pulse Gallery 11": {
+      "resource": "Pixel Pulse Gallery 11.glb",
+      "resource_type": "door"
+    },
+    "Pixel Pulse Gallery 12": {
+      "resource": "Pixel Pulse Gallery 12.glb",
+      "resource_type": "door"
+    },
+    "Pixel Pulse Gallery 13": {
+      "resource": "Pixel Pulse Gallery 13.glb",
+      "resource_type": "door"
+    }
+  },
+  "Pixel Pulse Gallery 9": {
+    "parent": "root",
+    "resource": "Pixel Pulse Gallery 9.glb",
+    "template": "T_pannels.glb",
+    "1 (1158)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1158).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-27.711,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #0 1 (1158)"
+    },
+    "1 (1159)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1159).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[12.625,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #1 1 (1159)"
+    },
+    "1 (1160)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1160).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-12.625,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #2 1 (1160)"
+    },
+    "1 (1161)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1161).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-27.711,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #3 1 (1161)"
+    },
+    "1 (1162)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1162).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[12.625,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #4 1 (1162)"
+    },
+    "1 (1163)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1163).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-12.625,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #5 1 (1163)"
+    },
+    "1 (1164)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1164).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-24.632,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #6 1 (1164)"
+    },
+    "1 (1165)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1165).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-24.632,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #7 1 (1165)"
+    },
+    "1 (1166)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1166).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-21.553,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #8 1 (1166)"
+    },
+    "1 (1167)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1167).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-21.553,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #9 1 (1167)"
+    },
+    "1 (1168)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1168).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-18.474,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #10 1 (1168)"
+    },
+    "1 (1169)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1169).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-18.474,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #11 1 (1169)"
+    },
+    "1 (1170)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1170).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-15.395,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #12 1 (1170)"
+    },
+    "1 (1171)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1171).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-15.395,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #13 1 (1171)"
+    },
+    "1 (1172)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1172).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-12.316,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #14 1 (1172)"
+    },
+    "1 (1173)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1173).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-12.316,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #15 1 (1173)"
+    },
+    "1 (1174)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1174).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-9.237,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #16 1 (1174)"
+    },
+    "1 (1175)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1175).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-9.237,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #17 1 (1175)"
+    },
+    "1 (1176)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1176).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-6.158,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #18 1 (1176)"
+    },
+    "1 (1177)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1177).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-6.158,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #19 1 (1177)"
+    },
+    "1 (1178)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1178).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-3.079,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #20 1 (1178)"
+    },
+    "1 (1179)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1179).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-3.079,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #21 1 (1179)"
+    },
+    "1 (1180)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1180).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-0.000,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #22 1 (1180)"
+    },
+    "1 (1181)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1181).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-0.000,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #23 1 (1181)"
+    },
+    "1 (1182)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1182).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,3.079,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #24 1 (1182)"
+    },
+    "1 (1183)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1183).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,3.079,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #25 1 (1183)"
+    },
+    "1 (1184)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1184).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,6.158,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #26 1 (1184)"
+    },
+    "1 (1185)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1185).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,6.158,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #27 1 (1185)"
+    },
+    "1 (1186)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1186).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,9.237,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #28 1 (1186)"
+    },
+    "1 (1187)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1187).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,9.237,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #29 1 (1187)"
+    },
+    "1 (1188)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1188).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,12.316,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #30 1 (1188)"
+    },
+    "1 (1189)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1189).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,12.316,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #31 1 (1189)"
+    },
+    "1 (1190)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1190).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,15.395,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #32 1 (1190)"
+    },
+    "1 (1191)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1191).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,15.395,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #33 1 (1191)"
+    },
+    "1 (1192)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1192).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,18.473,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #34 1 (1192)"
+    },
+    "1 (1193)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1193).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,18.473,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #35 1 (1193)"
+    },
+    "1 (1194)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1194).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,21.552,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #36 1 (1194)"
+    },
+    "1 (1195)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1195).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[9.375,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #37 1 (1195)"
+    },
+    "1 (1196)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1196).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-9.375,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #38 1 (1196)"
+    },
+    "1 (1197)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1197).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,21.552,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #39 1 (1197)"
+    },
+    "1 (1198)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1198).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[9.375,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #40 1 (1198)"
+    },
+    "1 (1199)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1199).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-9.375,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #41 1 (1199)"
+    },
+    "1 (1200)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1200).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,24.631,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #42 1 (1200)"
+    },
+    "1 (1201)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1201).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.125,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #43 1 (1201)"
+    },
+    "1 (1202)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1202).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.125,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #44 1 (1202)"
+    },
+    "1 (1203)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1203).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,24.631,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #45 1 (1203)"
+    },
+    "1 (1204)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1204).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.125,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #46 1 (1204)"
+    },
+    "1 (1205)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1205).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.125,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #47 1 (1205)"
+    },
+    "1 (1206)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1206).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,27.710,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #48 1 (1206)"
+    },
+    "1 (1207)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1207).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[2.875,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #49 1 (1207)"
+    },
+    "1 (1208)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1208).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-2.875,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #50 1 (1208)"
+    },
+    "1 (1209)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1209).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,27.710,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #51 1 (1209)"
+    },
+    "1 (1210)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1210).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[2.875,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #52 1 (1210)"
+    },
+    "1 (1211)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1211).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-2.875,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #53 1 (1211)"
+    },
+    "1 (1212)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1212).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,9.937,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #54 1 (1212)"
+    },
+    "1 (1213)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1213).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,9.937,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #55 1 (1213)"
+    },
+    "1 (1214)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1214).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-20.063,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #56 1 (1214)"
+    },
+    "1 (1215)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1215).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-20.063,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #57 1 (1215)"
+    },
+    "1 (1216)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1216).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,9.937,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #58 1 (1216)"
+    },
+    "1 (1217)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1217).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-20.063,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #59 1 (1217)"
+    },
+    "1 (1218)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1218).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-20.063,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #60 1 (1218)"
+    },
+    "1 (1219)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1219).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,9.937,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #61 1 (1219)"
+    },
+    "1 (1220)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1220).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,13.312,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #62 1 (1220)"
+    },
+    "1 (1221)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1221).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,13.312,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #63 1 (1221)"
+    },
+    "1 (1222)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1222).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-16.688,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #64 1 (1222)"
+    },
+    "1 (1223)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1223).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-16.688,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #65 1 (1223)"
+    },
+    "1 (1224)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1224).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,13.312,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #66 1 (1224)"
+    },
+    "1 (1225)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1225).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-16.688,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #67 1 (1225)"
+    },
+    "1 (1226)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1226).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-16.688,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #68 1 (1226)"
+    },
+    "1 (1227)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1227).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,13.312,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #69 1 (1227)"
+    },
+    "1 (1228)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1228).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,16.687,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #70 1 (1228)"
+    },
+    "1 (1229)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1229).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,16.687,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #71 1 (1229)"
+    },
+    "1 (1230)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1230).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-13.313,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #72 1 (1230)"
+    },
+    "1 (1231)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1231).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-13.313,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #73 1 (1231)"
+    },
+    "1 (1233)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1233).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,16.687,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #74 1 (1233)"
+    },
+    "1 (1234)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1234).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-13.313,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #75 1 (1234)"
+    },
+    "1 (1235)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1235).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-13.313,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #76 1 (1235)"
+    },
+    "1 (1236)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1236).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,16.687,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #77 1 (1236)"
+    },
+    "1 (1237)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1237).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,20.062,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #78 1 (1237)"
+    },
+    "1 (1238)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1238).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,20.062,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #79 1 (1238)"
+    },
+    "1 (1239)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1239).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-9.938,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #80 1 (1239)"
+    },
+    "1 (1240)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1240).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-9.938,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #81 1 (1240)"
+    },
+    "1 (1241)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1241).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,20.062,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #82 1 (1241)"
+    },
+    "1 (1242)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1242).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-9.938,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #83 1 (1242)"
+    },
+    "1 (1243)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1243).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-9.938,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #84 1 (1243)"
+    },
+    "1 (1244)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1244).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,20.062,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #85 1 (1244)"
+    },
+    "root": {
+      "resource": "root.glb",
+      "resource_type": "door"
+    },
+    "Pixel Pulse Gallery 9#1": {
+      "resource": "Pixel Pulse Gallery 9#1.glb",
+      "resource_type": "door"
+    }
+  },
+  "Pixel Pulse Gallery 9#1": {
+    "parent": "Pixel Pulse Gallery 9",
+    "resource": "Pixel Pulse Gallery 9#1.glb",
+    "template": "T_small.glb",
+    "1 (1245)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1245).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-11.400,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #86 1 (1245)"
+    },
+    "1 (1246)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1246).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[7.751,-15.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #87 1 (1246)"
+    },
+    "1 (1247)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1247).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-7.751,-15.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #88 1 (1247)"
+    },
+    "1 (1248)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1248).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-10.688,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #89 1 (1248)"
+    },
+    "1 (1249)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1249).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[7.751,15.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #90 1 (1249)"
+    },
+    "1 (1250)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1250).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-7.751,15.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #91 1 (1250)"
+    },
+    "1 (1251)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1251).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-5.700,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #92 1 (1251)"
+    },
+    "1 (1252)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1252).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-3.563,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #93 1 (1252)"
+    },
+    "1 (1253)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1253).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-0.000,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #94 1 (1253)"
+    },
+    "1 (1254)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1254).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,3.562,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #95 1 (1254)"
+    },
+    "1 (1255)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1255).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,5.700,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #96 1 (1255)"
+    },
+    "1 (1256)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1256).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,10.687,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #97 1 (1256)"
+    },
+    "1 (1257)": {
+      "resource": "/Pixel Pulse Gallery 9/1 (1257).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,11.399,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #98 1 (1257)"
+    },
+    "Pixel Pulse Gallery 9": {
+      "resource": "Pixel Pulse Gallery 9.glb",
+      "resource_type": "door"
+    }
+  },
+  "Pixel Pulse Gallery 10": {
+    "parent": "root",
+    "resource": "Pixel Pulse Gallery 10.glb",
+    "template": "T_pannels.glb",
+    "1 (1124)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1124).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-27.711,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #99 1 (1124)"
+    },
+    "1 (1125)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1125).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[12.625,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #100 1 (1125)"
+    },
+    "1 (1126)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1126).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-12.625,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #101 1 (1126)"
+    },
+    "1 (1127)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1127).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-27.711,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #102 1 (1127)"
+    },
+    "1 (1128)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1128).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[12.625,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #103 1 (1128)"
+    },
+    "1 (1129)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1129).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-12.625,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #104 1 (1129)"
+    },
+    "1 (1130)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1130).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-24.632,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #105 1 (1130)"
+    },
+    "1 (1131)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1131).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-24.632,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #106 1 (1131)"
+    },
+    "1 (1132)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1132).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-21.553,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #107 1 (1132)"
+    },
+    "1 (1133)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1133).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-21.553,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #108 1 (1133)"
+    },
+    "1 (1134)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1134).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-18.474,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #109 1 (1134)"
+    },
+    "1 (1135)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1135).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-18.474,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #110 1 (1135)"
+    },
+    "1 (1136)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1136).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-15.395,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #111 1 (1136)"
+    },
+    "1 (1137)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1137).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-15.395,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #112 1 (1137)"
+    },
+    "1 (1138)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1138).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-12.316,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #113 1 (1138)"
+    },
+    "1 (1139)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1139).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-12.316,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #114 1 (1139)"
+    },
+    "1 (1140)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1140).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-9.237,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #115 1 (1140)"
+    },
+    "1 (1141)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1141).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-9.237,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #116 1 (1141)"
+    },
+    "1 (1142)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1142).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-6.158,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #117 1 (1142)"
+    },
+    "1 (1143)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1143).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-6.158,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #118 1 (1143)"
+    },
+    "1 (1144)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1144).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-3.079,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #119 1 (1144)"
+    },
+    "1 (1145)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1145).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-3.079,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #120 1 (1145)"
+    },
+    "1 (1146)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1146).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-0.000,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #121 1 (1146)"
+    },
+    "1 (1147)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1147).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-0.000,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #122 1 (1147)"
+    },
+    "1 (1148)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1148).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,3.079,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #123 1 (1148)"
+    },
+    "1 (1149)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1149).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,3.079,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #124 1 (1149)"
+    },
+    "1 (1150)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1150).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,6.158,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #125 1 (1150)"
+    },
+    "1 (1151)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1151).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,6.158,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #126 1 (1151)"
+    },
+    "1 (1152)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1152).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,9.237,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #127 1 (1152)"
+    },
+    "1 (1153)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1153).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,9.237,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #128 1 (1153)"
+    },
+    "1 (1154)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1154).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,12.316,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #129 1 (1154)"
+    },
+    "1 (1155)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1155).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,12.316,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #130 1 (1155)"
+    },
+    "1 (1156)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1156).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,15.395,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #131 1 (1156)"
+    },
+    "1 (1157)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1157).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,15.395,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #132 1 (1157)"
+    },
+    "1 (1265)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1265).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,18.473,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #133 1 (1265)"
+    },
+    "1 (1266)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1266).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,18.473,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #134 1 (1266)"
+    },
+    "1 (1267)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1267).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,21.552,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #135 1 (1267)"
+    },
+    "1 (1268)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1268).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[9.375,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #136 1 (1268)"
+    },
+    "1 (1269)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1269).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-9.375,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #137 1 (1269)"
+    },
+    "1 (1270)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1270).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,21.552,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #138 1 (1270)"
+    },
+    "1 (1271)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1271).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[9.375,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #139 1 (1271)"
+    },
+    "1 (1272)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1272).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-9.375,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #140 1 (1272)"
+    },
+    "1 (1273)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1273).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,24.631,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #141 1 (1273)"
+    },
+    "1 (1274)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1274).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.125,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #142 1 (1274)"
+    },
+    "1 (1275)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1275).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.125,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #143 1 (1275)"
+    },
+    "1 (1276)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1276).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,24.631,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #144 1 (1276)"
+    },
+    "1 (1277)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1277).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.125,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #145 1 (1277)"
+    },
+    "1 (1278)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1278).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.125,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #146 1 (1278)"
+    },
+    "1 (1279)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1279).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,27.710,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #147 1 (1279)"
+    },
+    "1 (1280)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1280).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[2.875,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #148 1 (1280)"
+    },
+    "1 (1281)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1281).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-2.875,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #149 1 (1281)"
+    },
+    "1 (1282)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1282).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,27.710,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #150 1 (1282)"
+    },
+    "1 (1283)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1283).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[2.875,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #151 1 (1283)"
+    },
+    "1 (1284)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1284).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-2.875,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #152 1 (1284)"
+    },
+    "1 (1285)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1285).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,9.937,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #153 1 (1285)"
+    },
+    "1 (1286)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1286).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,9.937,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #154 1 (1286)"
+    },
+    "1 (1287)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1287).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-19.500,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #155 1 (1287)"
+    },
+    "1 (1288)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1288).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-19.500,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #156 1 (1288)"
+    },
+    "1 (1289)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1289).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,10.500,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #157 1 (1289)"
+    },
+    "1 (1290)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1290).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-19.500,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #158 1 (1290)"
+    },
+    "1 (1291)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1291).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-19.500,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #159 1 (1291)"
+    },
+    "1 (1292)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1292).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,10.500,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #160 1 (1292)"
+    },
+    "1 (1293)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1293).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,13.312,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #161 1 (1293)"
+    },
+    "1 (1294)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1294).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,13.312,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #162 1 (1294)"
+    },
+    "1 (1295)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1295).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-15.000,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #163 1 (1295)"
+    },
+    "1 (1296)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1296).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-15.000,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #164 1 (1296)"
+    },
+    "1 (1297)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1297).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,15.000,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #165 1 (1297)"
+    },
+    "1 (1298)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1298).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-15.000,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #166 1 (1298)"
+    },
+    "1 (1299)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1299).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-15.000,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #167 1 (1299)"
+    },
+    "1 (1300)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1300).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,15.000,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #168 1 (1300)"
+    },
+    "1 (1301)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1301).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,16.687,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #169 1 (1301)"
+    },
+    "1 (1302)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1302).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,16.687,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #170 1 (1302)"
+    },
+    "1 (1303)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1303).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-10.500,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #171 1 (1303)"
+    },
+    "1 (1304)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1304).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-10.500,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #172 1 (1304)"
+    },
+    "1 (1305)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1305).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,19.500,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #173 1 (1305)"
+    },
+    "1 (1306)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1306).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-10.500,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #174 1 (1306)"
+    },
+    "1 (1307)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1307).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-10.500,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #175 1 (1307)"
+    },
+    "1 (1308)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1308).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,19.500,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #176 1 (1308)"
+    },
+    "1 (1309)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1309).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,20.062,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #177 1 (1309)"
+    },
+    "1 (1310)": {
+      "resource": "/Pixel Pulse Gallery 10/1 (1310).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,20.062,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #178 1 (1310)"
+    },
+    "root": {
+      "resource": "root.glb",
+      "resource_type": "door"
+    }
+  },
+  "Pixel Pulse Gallery 11": {
+    "parent": "root",
+    "resource": "Pixel Pulse Gallery 11.glb",
+    "template": "T_pannels.glb",
+    "1 (210)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (210).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-27.711,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #179 1 (210)"
+    },
+    "1 (211)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (211).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[12.625,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #180 1 (211)"
+    },
+    "1 (212)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (212).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-12.625,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #181 1 (212)"
+    },
+    "1 (213)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (213).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-27.711,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #182 1 (213)"
+    },
+    "1 (214)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (214).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[12.625,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #183 1 (214)"
+    },
+    "1 (215)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (215).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-12.625,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #184 1 (215)"
+    },
+    "1 (216)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (216).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-24.632,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #185 1 (216)"
+    },
+    "1 (217)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (217).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-24.632,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #186 1 (217)"
+    },
+    "1 (218)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (218).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-21.553,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #187 1 (218)"
+    },
+    "1 (219)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (219).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-21.553,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #188 1 (219)"
+    },
+    "1 (220)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (220).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-18.474,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #189 1 (220)"
+    },
+    "1 (221)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (221).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-18.474,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #190 1 (221)"
+    },
+    "1 (222)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (222).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-15.395,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #191 1 (222)"
+    },
+    "1 (223)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (223).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-15.395,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #192 1 (223)"
+    },
+    "1 (224)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (224).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-12.316,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #193 1 (224)"
+    },
+    "1 (225)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (225).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-12.316,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #194 1 (225)"
+    },
+    "1 (226)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (226).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-9.237,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #195 1 (226)"
+    },
+    "1 (227)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (227).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-9.237,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #196 1 (227)"
+    },
+    "1 (228)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (228).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-6.158,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #197 1 (228)"
+    },
+    "1 (229)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (229).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-6.158,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #198 1 (229)"
+    },
+    "1 (230)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (230).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-3.079,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #199 1 (230)"
+    },
+    "1 (231)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (231).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-3.079,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #200 1 (231)"
+    },
+    "1 (232)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (232).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-0.000,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #201 1 (232)"
+    },
+    "1 (233)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (233).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-0.000,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #202 1 (233)"
+    },
+    "1 (234)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (234).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,3.079,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #203 1 (234)"
+    },
+    "1 (235)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (235).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,3.079,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #204 1 (235)"
+    },
+    "1 (236)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (236).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,6.158,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #205 1 (236)"
+    },
+    "1 (237)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (237).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,6.158,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #206 1 (237)"
+    },
+    "1 (238)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (238).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,9.237,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #207 1 (238)"
+    },
+    "1 (239)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (239).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,9.237,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #208 1 (239)"
+    },
+    "1 (240)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (240).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,12.316,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #209 1 (240)"
+    },
+    "1 (241)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (241).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,12.316,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #210 1 (241)"
+    },
+    "1 (242)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (242).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,15.395,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #211 1 (242)"
+    },
+    "1 (243)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (243).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,15.395,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #212 1 (243)"
+    },
+    "1 (244)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (244).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,18.473,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #213 1 (244)"
+    },
+    "1 (245)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (245).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,18.473,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #214 1 (245)"
+    },
+    "1 (246)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (246).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,21.552,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #215 1 (246)"
+    },
+    "1 (247)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (247).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[9.375,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #216 1 (247)"
+    },
+    "1 (248)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (248).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-9.375,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #217 1 (248)"
+    },
+    "1 (249)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (249).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,21.552,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #218 1 (249)"
+    },
+    "1 (250)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (250).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[9.375,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #219 1 (250)"
+    },
+    "1 (251)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (251).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-9.375,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #220 1 (251)"
+    },
+    "1 (252)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (252).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,24.631,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #221 1 (252)"
+    },
+    "1 (253)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (253).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.125,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #222 1 (253)"
+    },
+    "1 (254)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (254).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.125,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #223 1 (254)"
+    },
+    "1 (255)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (255).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,24.631,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #224 1 (255)"
+    },
+    "1 (256)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (256).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.125,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #225 1 (256)"
+    },
+    "1 (257)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (257).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.125,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #226 1 (257)"
+    },
+    "1 (258)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (258).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,27.710,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #227 1 (258)"
+    },
+    "1 (259)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (259).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[2.875,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #228 1 (259)"
+    },
+    "1 (260)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (260).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-2.875,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #229 1 (260)"
+    },
+    "1 (261)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (261).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,27.710,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #230 1 (261)"
+    },
+    "1 (262)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (262).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[2.875,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #231 1 (262)"
+    },
+    "1 (263)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (263).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-2.875,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #232 1 (263)"
+    },
+    "1 (264)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (264).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,9.937,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #233 1 (264)"
+    },
+    "1 (265)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (265).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,9.937,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #234 1 (265)"
+    },
+    "1 (266)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (266).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-20.063,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #235 1 (266)"
+    },
+    "1 (267)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (267).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-20.063,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #236 1 (267)"
+    },
+    "1 (268)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (268).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,9.937,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #237 1 (268)"
+    },
+    "1 (269)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (269).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-20.063,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #238 1 (269)"
+    },
+    "1 (270)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (270).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-20.063,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #239 1 (270)"
+    },
+    "1 (271)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (271).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,9.937,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #240 1 (271)"
+    },
+    "1 (272)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (272).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,13.312,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #241 1 (272)"
+    },
+    "1 (273)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (273).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,13.312,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #242 1 (273)"
+    },
+    "1 (274)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (274).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-16.688,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #243 1 (274)"
+    },
+    "1 (275)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (275).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-16.688,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #244 1 (275)"
+    },
+    "1 (276)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (276).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,13.312,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #245 1 (276)"
+    },
+    "1 (277)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (277).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-16.688,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #246 1 (277)"
+    },
+    "1 (278)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (278).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-16.688,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #247 1 (278)"
+    },
+    "1 (279)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (279).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,13.312,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #248 1 (279)"
+    },
+    "1 (280)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (280).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,16.687,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #249 1 (280)"
+    },
+    "1 (281)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (281).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,16.687,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #250 1 (281)"
+    },
+    "1 (282)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (282).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-13.313,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #251 1 (282)"
+    },
+    "1 (283)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (283).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-13.313,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #252 1 (283)"
+    },
+    "1 (284)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (284).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,16.687,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #253 1 (284)"
+    },
+    "1 (285)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (285).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-13.313,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #254 1 (285)"
+    },
+    "1 (286)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (286).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-13.313,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #255 1 (286)"
+    },
+    "1 (387)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (387).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,16.687,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #256 1 (387)"
+    },
+    "1 (388)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (388).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,20.062,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #257 1 (388)"
+    },
+    "1 (389)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (389).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,20.062,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #258 1 (389)"
+    },
+    "1 (390)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (390).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-9.938,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #259 1 (390)"
+    },
+    "1 (392)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (392).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-9.938,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #260 1 (392)"
+    },
+    "1 (393)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (393).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,20.062,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #261 1 (393)"
+    },
+    "1 (395)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (395).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-9.938,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #262 1 (395)"
+    },
+    "1 (396)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (396).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-9.938,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #263 1 (396)"
+    },
+    "1 (397)": {
+      "resource": "/Pixel Pulse Gallery 11/1 (397).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,20.062,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #264 1 (397)"
+    },
+    "root": {
+      "resource": "root.glb",
+      "resource_type": "door"
+    }
+  },
+  "Pixel Pulse Gallery 12": {
+    "parent": "root",
+    "resource": "Pixel Pulse Gallery 12.glb",
+    "template": "T_pannels.glb",
+    "1 (511)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (511).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-27.711,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #265 1 (511)"
+    },
+    "1 (512)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (512).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[12.625,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #266 1 (512)"
+    },
+    "1 (513)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (513).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-12.625,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #267 1 (513)"
+    },
+    "1 (514)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (514).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-27.711,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #268 1 (514)"
+    },
+    "1 (515)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (515).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[12.625,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #269 1 (515)"
+    },
+    "1 (516)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (516).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-12.625,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #270 1 (516)"
+    },
+    "1 (517)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (517).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-24.632,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #271 1 (517)"
+    },
+    "1 (518)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (518).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-24.632,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #272 1 (518)"
+    },
+    "1 (519)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (519).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-21.553,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #273 1 (519)"
+    },
+    "1 (520)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (520).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-21.553,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #274 1 (520)"
+    },
+    "1 (521)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (521).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-18.474,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #275 1 (521)"
+    },
+    "1 (522)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (522).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-18.474,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #276 1 (522)"
+    },
+    "1 (523)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (523).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "0.80",
+      "location": "[15.000,-15.395,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #277 1 (523)"
+    },
+    "1 (524)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (524).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-15.395,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #278 1 (524)"
+    },
+    "1 (525)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (525).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-12.316,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #279 1 (525)"
+    },
+    "1 (526)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (526).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-12.316,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #280 1 (526)"
+    },
+    "1 (527)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (527).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-9.237,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #281 1 (527)"
+    },
+    "1 (528)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (528).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-9.237,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #282 1 (528)"
+    },
+    "1 (529)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (529).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-6.158,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #283 1 (529)"
+    },
+    "1 (530)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (530).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-6.158,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #284 1 (530)"
+    },
+    "1 (531)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (531).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-3.079,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #285 1 (531)"
+    },
+    "1 (532)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (532).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-3.079,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #286 1 (532)"
+    },
+    "1 (533)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (533).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-0.000,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #287 1 (533)"
+    },
+    "1 (534)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (534).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-0.000,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #288 1 (534)"
+    },
+    "1 (535)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (535).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,3.079,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #289 1 (535)"
+    },
+    "1 (536)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (536).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,3.079,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #290 1 (536)"
+    },
+    "1 (537)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (537).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,6.158,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #291 1 (537)"
+    },
+    "1 (538)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (538).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,6.158,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #292 1 (538)"
+    },
+    "1 (539)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (539).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,9.237,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #293 1 (539)"
+    },
+    "1 (540)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (540).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,9.237,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #294 1 (540)"
+    },
+    "1 (541)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (541).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,12.316,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #295 1 (541)"
+    },
+    "1 (542)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (542).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,12.316,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #296 1 (542)"
+    },
+    "1 (543)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (543).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,15.395,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #297 1 (543)"
+    },
+    "1 (544)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (544).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,15.395,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #298 1 (544)"
+    },
+    "1 (545)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (545).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,18.473,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #299 1 (545)"
+    },
+    "1 (546)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (546).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,18.473,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #300 1 (546)"
+    },
+    "1 (547)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (547).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,21.552,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #301 1 (547)"
+    },
+    "1 (548)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (548).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[9.375,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #302 1 (548)"
+    },
+    "1 (549)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (549).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-9.375,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #303 1 (549)"
+    },
+    "1 (550)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (550).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,21.552,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #304 1 (550)"
+    },
+    "1 (551)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (551).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[9.375,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #305 1 (551)"
+    },
+    "1 (552)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (552).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-9.375,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #306 1 (552)"
+    },
+    "1 (553)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (553).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,24.631,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #307 1 (553)"
+    },
+    "1 (554)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (554).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.125,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #308 1 (554)"
+    },
+    "1 (573)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (573).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.125,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #309 1 (573)"
+    },
+    "1 (574)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (574).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,24.631,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #310 1 (574)"
+    },
+    "1 (575)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (575).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.125,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #311 1 (575)"
+    },
+    "1 (576)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (576).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.125,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #312 1 (576)"
+    },
+    "1 (577)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (577).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,27.710,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #313 1 (577)"
+    },
+    "1 (578)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (578).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[2.875,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #314 1 (578)"
+    },
+    "1 (579)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (579).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-2.875,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #315 1 (579)"
+    },
+    "1 (580)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (580).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,27.710,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #316 1 (580)"
+    },
+    "1 (581)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (581).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[2.875,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #317 1 (581)"
+    },
+    "1 (582)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (582).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-2.875,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #318 1 (582)"
+    },
+    "1 (583)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (583).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,11.625,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #319 1 (583)"
+    },
+    "1 (584)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (584).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,11.625,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #320 1 (584)"
+    },
+    "1 (585)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (585).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-18.375,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #321 1 (585)"
+    },
+    "1 (586)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (586).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-18.375,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #322 1 (586)"
+    },
+    "1 (587)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (587).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,11.625,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #323 1 (587)"
+    },
+    "1 (588)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (588).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-18.375,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #324 1 (588)"
+    },
+    "1 (589)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (589).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-18.375,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #325 1 (589)"
+    },
+    "1 (590)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (590).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,11.625,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #326 1 (590)"
+    },
+    "1 (591)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (591).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,18.374,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #327 1 (591)"
+    },
+    "1 (592)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (592).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,18.374,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #328 1 (592)"
+    },
+    "1 (593)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (593).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-11.626,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #329 1 (593)"
+    },
+    "1 (594)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (594).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-11.626,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #330 1 (594)"
+    },
+    "1 (595)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (595).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,18.374,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #331 1 (595)"
+    },
+    "1 (596)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (596).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-11.626,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #332 1 (596)"
+    },
+    "1 (597)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (597).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-11.626,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #333 1 (597)"
+    },
+    "1 (598)": {
+      "resource": "/Pixel Pulse Gallery 12/1 (598).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,18.374,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #334 1 (598)"
+    },
+    "root": {
+      "resource": "root.glb",
+      "resource_type": "door"
+    }
+  },
+  "Pixel Pulse Gallery 13": {
+    "parent": "root",
+    "resource": "Pixel Pulse Gallery 13.glb",
+    "template": "T_pannels.glb",
+    "1 (1063)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1063).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-27.711,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #335 1 (1063)"
+    },
+    "1 (1064)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1064).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[12.625,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #336 1 (1064)"
+    },
+    "1 (1065)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1065).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-12.625,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #337 1 (1065)"
+    },
+    "1 (1066)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1066).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-27.711,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #338 1 (1066)"
+    },
+    "1 (1067)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1067).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[12.625,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #339 1 (1067)"
+    },
+    "1 (1068)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1068).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-12.625,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #340 1 (1068)"
+    },
+    "1 (1069)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1069).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-24.632,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #341 1 (1069)"
+    },
+    "1 (1070)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1070).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-24.632,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #342 1 (1070)"
+    },
+    "1 (1071)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1071).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-21.553,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #343 1 (1071)"
+    },
+    "1 (1072)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1072).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-21.553,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #344 1 (1072)"
+    },
+    "1 (1073)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1073).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-18.474,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #345 1 (1073)"
+    },
+    "1 (1074)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1074).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-18.474,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #346 1 (1074)"
+    },
+    "1 (1075)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1075).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-15.395,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #347 1 (1075)"
+    },
+    "1 (1076)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1076).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-15.395,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #348 1 (1076)"
+    },
+    "1 (1077)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1077).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-12.316,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #349 1 (1077)"
+    },
+    "1 (1078)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1078).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-12.316,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #350 1 (1078)"
+    },
+    "1 (1079)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1079).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-9.237,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #351 1 (1079)"
+    },
+    "1 (1080)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1080).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-9.237,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #352 1 (1080)"
+    },
+    "1 (1081)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1081).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-6.158,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #353 1 (1081)"
+    },
+    "1 (1082)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1082).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-6.158,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #354 1 (1082)"
+    },
+    "1 (1083)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1083).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-3.079,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #355 1 (1083)"
+    },
+    "1 (1084)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1084).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-3.079,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #356 1 (1084)"
+    },
+    "1 (1085)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1085).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-0.000,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #357 1 (1085)"
+    },
+    "1 (1086)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1086).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-0.000,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #358 1 (1086)"
+    },
+    "1 (1087)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1087).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,3.079,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #359 1 (1087)"
+    },
+    "1 (1088)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1088).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,3.079,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #360 1 (1088)"
+    },
+    "1 (1089)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1089).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,6.158,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #361 1 (1089)"
+    },
+    "1 (1090)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1090).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,6.158,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #362 1 (1090)"
+    },
+    "1 (1091)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1091).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,9.237,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #363 1 (1091)"
+    },
+    "1 (1092)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1092).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,9.237,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #364 1 (1092)"
+    },
+    "1 (1093)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1093).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,12.316,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #365 1 (1093)"
+    },
+    "1 (1094)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1094).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,12.316,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #366 1 (1094)"
+    },
+    "1 (1095)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1095).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,15.395,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #367 1 (1095)"
+    },
+    "1 (1096)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1096).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,15.395,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #368 1 (1096)"
+    },
+    "1 (1097)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1097).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,18.473,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #369 1 (1097)"
+    },
+    "1 (1098)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1098).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,18.473,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #370 1 (1098)"
+    },
+    "1 (1099)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1099).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,21.552,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #371 1 (1099)"
+    },
+    "1 (1100)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1100).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[9.375,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #372 1 (1100)"
+    },
+    "1 (1101)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1101).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-9.375,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #373 1 (1101)"
+    },
+    "1 (1102)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (1102).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,21.552,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #374 1 (1102)"
+    },
+    "1 (901)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (901).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[9.375,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #375 1 (901)"
+    },
+    "1 (902)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (902).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-9.375,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #376 1 (902)"
+    },
+    "1 (903)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (903).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,24.631,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #377 1 (903)"
+    },
+    "1 (904)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (904).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.125,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #378 1 (904)"
+    },
+    "1 (905)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (905).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.125,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #379 1 (905)"
+    },
+    "1 (906)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (906).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,24.631,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #380 1 (906)"
+    },
+    "1 (917)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (917).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.125,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #381 1 (917)"
+    },
+    "1 (918)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (918).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.125,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #382 1 (918)"
+    },
+    "1 (919)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (919).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,27.710,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #383 1 (919)"
+    },
+    "1 (920)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (920).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[2.875,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #384 1 (920)"
+    },
+    "1 (921)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (921).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-2.875,-30.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #385 1 (921)"
+    },
+    "1 (922)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (922).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,27.710,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #386 1 (922)"
+    },
+    "1 (923)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (923).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[2.875,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #387 1 (923)"
+    },
+    "1 (924)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (924).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-2.875,30.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #388 1 (924)"
+    },
+    "1 (925)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (925).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,9.937,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #389 1 (925)"
+    },
+    "1 (926)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (926).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,9.937,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #390 1 (926)"
+    },
+    "1 (927)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (927).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-20.063,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #391 1 (927)"
+    },
+    "1 (928)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (928).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-20.063,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #392 1 (928)"
+    },
+    "1 (929)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (929).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,9.937,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #393 1 (929)"
+    },
+    "1 (930)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (930).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-20.063,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #394 1 (930)"
+    },
+    "1 (931)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (931).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-20.063,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #395 1 (931)"
+    },
+    "1 (932)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (932).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,9.937,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #396 1 (932)"
+    },
+    "1 (933)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (933).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,13.312,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #397 1 (933)"
+    },
+    "1 (934)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (934).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,13.312,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #398 1 (934)"
+    },
+    "1 (935)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (935).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-16.688,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #399 1 (935)"
+    },
+    "1 (936)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (936).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-16.688,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #400 1 (936)"
+    },
+    "1 (937)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (937).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,13.312,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #401 1 (937)"
+    },
+    "1 (938)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (938).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-16.688,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #402 1 (938)"
+    },
+    "1 (939)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (939).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-16.688,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #403 1 (939)"
+    },
+    "1 (940)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (940).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,13.312,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #404 1 (940)"
+    },
+    "1 (941)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (941).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,16.687,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #405 1 (941)"
+    },
+    "1 (942)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (942).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,16.687,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #406 1 (942)"
+    },
+    "1 (943)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (943).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-13.313,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #407 1 (943)"
+    },
+    "1 (944)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (944).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-13.313,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #408 1 (944)"
+    },
+    "1 (945)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (945).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,16.687,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #409 1 (945)"
+    },
+    "1 (946)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (946).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-13.313,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #410 1 (946)"
+    },
+    "1 (947)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (947).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-13.313,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #411 1 (947)"
+    },
+    "1 (948)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (948).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,16.687,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #412 1 (948)"
+    },
+    "1 (949)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (949).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,20.062,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #413 1 (949)"
+    },
+    "1 (950)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (950).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,20.062,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #414 1 (950)"
+    },
+    "1 (951)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (951).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-5.750,-9.938,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #415 1 (951)"
+    },
+    "1 (952)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (952).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[5.750,-9.938,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #416 1 (952)"
+    },
+    "1 (953)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (953).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,20.062,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #417 1 (953)"
+    },
+    "1 (954)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (954).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-6.250,-9.938,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #418 1 (954)"
+    },
+    "1 (955)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (955).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,-9.938,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #419 1 (955)"
+    },
+    "1 (956)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (956).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[6.250,20.062,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #420 1 (956)"
+    },
+    "root": {
+      "resource": "root.glb",
+      "resource_type": "door"
+    },
+    "Pixel Pulse Gallery 13#1": {
+      "resource": "Pixel Pulse Gallery 13#1.glb",
+      "resource_type": "door"
+    }
+  },
+  "Pixel Pulse Gallery 13#1": {
+    "parent": "Pixel Pulse Gallery 13",
+    "resource": "Pixel Pulse Gallery 13#1.glb",
+    "template": "T_small.glb",
+    "1 (957)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (957).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[15.000,-0.001,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #421 1 (957)"
+    },
+    "1 (958)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (958).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[7.751,-15.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #422 1 (958)"
+    },
+    "1 (959)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (959).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-7.751,-15.000,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #423 1 (959)"
+    },
+    "1 (960)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (960).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-15.000,-0.001,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #424 1 (960)"
+    },
+    "1 (961)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (961).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[7.751,15.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #425 1 (961)"
+    },
+    "1 (962)": {
+      "resource": "/Pixel Pulse Gallery 13/1 (962).png",
+      "resource_type": "image",
+      "width": "1.00",
+      "height": "1.00",
+      "location": "[-7.751,15.000,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #426 1 (962)"
+    },
+    "Pixel Pulse Gallery 13": {
+      "resource": "Pixel Pulse Gallery 13.glb",
+      "resource_type": "door"
+    }
+  },
+  "Technical": {
+    "ambientLight": 0.5,
+    "pointLight": 50,
+    "scaleFactor": 2.5
+  }
+}
